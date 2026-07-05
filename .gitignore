@@ -1,0 +1,18 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+SwagLabPages/
+tests/*
+
+!tests/DemoBlazeTestSuite/
+!tests/DemoBlazeTestSuite/**
+
+!tests/screenshots/
+!tests/screenshots/**
+
+
